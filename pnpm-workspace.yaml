@@ -3,7 +3,12 @@ minimumReleaseAgeExclude:
   - js-yaml@4.1.2 || 4.3.0 || 4.3.1
   - fast-uri@3.1.3 || 3.1.4 || 3.1.5
 overrides:
+  cross-spawn@>=7.0.0 <7.1.1: ^7.1.1
   diff@>=6.0.0 <8.0.3: ">=8.0.3"
   fast-uri@<=3.1.0: ">=3.1.1"
   fast-uri@<=3.1.1: ">=3.1.2"
+  glob@<=14.0.5: ^14.0.6
+  minimatch@>=7.0.0 <11.0.1: ^11.0.1
+  minimatch@>=7.4.0 <=11.0.7: ^11.0.8
   serialize-javascript@<=7.0.2: ">=7.0.3"
+  terser@>=5.0.0 <5.51.3: ^5.51.3
