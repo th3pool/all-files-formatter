@@ -1,3 +1,11 @@
+name: Publish VS Code Extension
+
+on:
+    push:
+        tags:
+            - 'v*'
+    workflow_dispatch:
+
 jobs:
     publish:
         runs-on: ubuntu-latest
@@ -6,8 +14,10 @@ jobs:
             id-token: write
         steps:
             - uses: actions/checkout@v4
+            - uses: pnpm/action-setup@v4
             - uses: actions/setup-node@v4
               with:
                   node-version: 22
-            - run: npm ci
-            - run: npx @vscode/vsce publish --oidc
+                  cache: pnpm
+            - run: pnpm install --frozen-lockfile
+            - run: pnpm exec vsce publish --oidc --no-dependencies
