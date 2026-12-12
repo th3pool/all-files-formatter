@@ -1,5 +1,7 @@
 # All Files Formatter
 
+[![.github/workflows/publish.yml](https://github.com/th3fishmk/all-files-formatter/actions/workflows/publish.yml/badge.svg)](https://github.com/th3fishmk/all-files-formatter/actions/workflows/publish.yml)
+
 Format all files in your workspace, the right way.
 
 ## Features
